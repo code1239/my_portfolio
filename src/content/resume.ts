@@ -26,6 +26,7 @@ export type Resume = {
   skills: { group: string; items: string[] }[];
   research: { org: string; role: string; period: string; bullets: string[] }[];
   education: { school: string; degree: string; period: string };
+  projects: { name: string; desc: string; url: string; stack: string }[];
   certificate: { title: string; issuer: string; detail: string; date: string };
 };
 
@@ -91,6 +92,13 @@ export const resume: Record<Lang, Resume> = {
       degree: "B.Sc. in Computer Engineering",
       period: "Oct 2016 – Aug 2021",
     },
+    projects: [
+      { name: "Yüz Yüze", url: "https://yuzyuze-seven.vercel.app", stack: "FastAPI, React, ComfyUI, Wan 2.2", desc: "Replaces the person in a YouTube clip with your photo, running locally on a 12 GB GPU." },
+      { name: "Gender Classifier", url: "https://gender-classifier-app.vercel.app", stack: "ONNX Runtime Web, YuNet, ViT", desc: "In-browser appearance-based gender estimation, no server needed." },
+      { name: "Muhasebeci", url: "https://muhasebeciapp.vercel.app", stack: "Next.js, Neon Postgres", desc: "Personal income and expense tracker with recurring rules, installments and rent tracking." },
+      { name: "Defter", url: "https://mygunluk.vercel.app", stack: "Next.js, Expo", desc: "Personal journal for web and Android with mood tracking, tags, search and export." },
+      { name: "QR Menu", url: "https://qrmenu-sepia.vercel.app", stack: "Next.js, Supabase", desc: "Multi-tenant QR menu and ordering app for cafes with a Kanban order board." },
+    ],
     certificate: {
       title: "Fundamentals of Agents",
       issuer: "Hugging Face",
@@ -159,6 +167,13 @@ export const resume: Record<Lang, Resume> = {
       degree: "Bilgisayar Mühendisliği, Lisans",
       period: "Eki 2016 – Ağu 2021",
     },
+    projects: [
+      { name: "Yüz Yüze", url: "https://yuzyuze-seven.vercel.app", stack: "FastAPI, React, ComfyUI, Wan 2.2", desc: "YouTube klibindeki kişiyi senin fotoğrafınla değiştirir; 12 GB GPU'lu bir bilgisayarda yerel çalışır." },
+      { name: "Görünüş Tahmini", url: "https://gender-classifier-app.vercel.app", stack: "ONNX Runtime Web, YuNet, ViT", desc: "Tarayıcıda, sunucusuz çalışan görünüşe dayalı cinsiyet tahmini." },
+      { name: "Muhasebeci", url: "https://muhasebeciapp.vercel.app", stack: "Next.js, Neon Postgres", desc: "Tekrarlayan kurallar, taksitler ve kira takibi olan kişisel gelir-gider uygulaması." },
+      { name: "Defter", url: "https://mygunluk.vercel.app", stack: "Next.js, Expo", desc: "Ruh hâli takibi, etiket, arama ve dışa aktarma olan web ve Android günlük uygulaması." },
+      { name: "QR Menü", url: "https://qrmenu-sepia.vercel.app", stack: "Next.js, Supabase", desc: "Kafeler için çok işletmeli QR menü ve sipariş uygulaması, Kanban sipariş panosuyla." },
+    ],
     certificate: {
       title: "Ajanların Temelleri (Fundamentals of Agents)",
       issuer: "Hugging Face",

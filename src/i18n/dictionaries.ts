@@ -1,7 +1,7 @@
 import type { Lang } from "@/content/types";
 
 export type Dict = {
-  nav: { about: string; experience: string; skills: string; certificates: string; education: string; contact: string };
+  nav: { about: string; experience: string; skills: string; certificates: string; education: string; projects: string; contact: string };
   hero: { greeting: string; cta: string; downloadCv: string; available: string };
   sections: {
     about: string;
@@ -10,6 +10,7 @@ export type Dict = {
     certificates: string;
     research: string;
     education: string;
+    projects: string;
     contact: string;
   };
   experience: { clients: string };
@@ -36,7 +37,7 @@ export type Dict = {
 
 export const dictionaries: Record<Lang, Dict> = {
   en: {
-    nav: { about: "About", experience: "Experience", skills: "Skills", certificates: "Certificates", education: "Education", contact: "Contact" },
+    nav: { about: "About", experience: "Experience", skills: "Skills", certificates: "Certificates", education: "Education", projects: "Projects", contact: "Contact" },
     hero: { greeting: "Hi, I'm", cta: "Get in touch", downloadCv: "Download CV", available: "Open to new opportunities" },
     sections: {
       about: "About",
@@ -45,6 +46,7 @@ export const dictionaries: Record<Lang, Dict> = {
       certificates: "Certificates",
       research: "Research & internships",
       education: "Education",
+      projects: "Projects",
       contact: "Let's talk",
     },
     experience: { clients: "Clients" },
@@ -69,7 +71,7 @@ export const dictionaries: Record<Lang, Dict> = {
     aria: { toggleTheme: "Toggle theme", toggleLang: "Switch language" },
   },
   tr: {
-    nav: { about: "Hakkımda", experience: "Deneyim", skills: "Yetenekler", certificates: "Sertifikalar", education: "Eğitim", contact: "İletişim" },
+    nav: { about: "Hakkımda", experience: "Deneyim", skills: "Yetenekler", certificates: "Sertifikalar", education: "Eğitim", projects: "Projeler", contact: "İletişim" },
     hero: { greeting: "Merhaba, ben", cta: "İletişime geç", downloadCv: "CV İndir", available: "Yeni fırsatlara açığım" },
     sections: {
       about: "Hakkımda",
@@ -78,6 +80,7 @@ export const dictionaries: Record<Lang, Dict> = {
       certificates: "Sertifikalar",
       research: "Araştırma & stajlar",
       education: "Eğitim",
+      projects: "Projeler",
       contact: "Konuşalım",
     },
     experience: { clients: "Müşteriler" },

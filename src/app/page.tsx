@@ -5,6 +5,7 @@ import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
+import { Projects } from "@/components/Projects";
 import { ResearchEducation } from "@/components/ResearchEducation";
 import { Skills } from "@/components/Skills";
 import { FloatingWhatsApp } from "@/components/WhatsAppButton";
@@ -20,6 +21,7 @@ export default function Home() {
         <Skills />
         <Certificates />
         <ResearchEducation />
+        <Projects />
         <Contact />
       </main>
       <Footer />

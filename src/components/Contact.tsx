@@ -28,7 +28,7 @@ function Row({ label, value, href }: { label: string; value: string; href: strin
 export function Contact() {
   const { t } = useT();
   return (
-    <Section id="contact" n="06" title={t.sections.contact}>
+    <Section id="contact" n="07" title={t.sections.contact}>
       <Reveal>
         <p className="font-serif text-4xl leading-tight tracking-tight sm:text-5xl">{t.contact.heading}</p>
         <p className="mt-4 text-muted">{t.contact.sub}</p>
