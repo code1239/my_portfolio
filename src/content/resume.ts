@@ -93,7 +93,7 @@ export const resume: Record<Lang, Resume> = {
       period: "Oct 2016 – Aug 2021",
     },
     projects: [
-      { name: "AvatarAI", url: "https://github.com/code1239/avatarai", stack: "FastAPI, Whisper, three-vrm, OpenAI", desc: "Real-time Turkish voice chat with a lip-synced 3D avatar; speech recognition and synthesis run locally, only the LLM uses OpenAI." },
+      { name: "AvatarAI", url: "https://github.com/code1239/avatarai", stack: "FastAPI, Gemma 4, Whisper, three-vrm", desc: "Real-time Turkish voice chat with a lip-synced 3D avatar; runs fully local (Gemma 4, Whisper, TTS) and can search and write Notion pages by voice." },
       { name: "Yüz Yüze", url: "https://yuzyuze-seven.vercel.app", stack: "FastAPI, React, ComfyUI, Wan 2.2", desc: "Replaces the person in a YouTube clip with your photo, running locally on a 12 GB GPU." },
       { name: "Gender Classifier", url: "https://gender-classifier-app.vercel.app", stack: "ONNX Runtime Web, YuNet, ViT", desc: "In-browser appearance-based gender estimation, no server needed." },
       { name: "Muhasebeci", url: "https://muhasebeciapp.vercel.app", stack: "Next.js, Neon Postgres", desc: "Personal income and expense tracker with recurring rules, installments and rent tracking." },
@@ -169,7 +169,7 @@ export const resume: Record<Lang, Resume> = {
       period: "Eki 2016 – Ağu 2021",
     },
     projects: [
-      { name: "AvatarAI", url: "https://github.com/code1239/avatarai", stack: "FastAPI, Whisper, three-vrm, OpenAI", desc: "Dudak senkronlu 3D avatarla gerçek zamanlı Türkçe sesli sohbet; konuşma tanıma ve ses sentezi yerelde, yalnızca dil modeli OpenAI." },
+      { name: "AvatarAI", url: "https://github.com/code1239/avatarai", stack: "FastAPI, Gemma 4, Whisper, three-vrm", desc: "Dudak senkronlu 3D avatarla gerçek zamanlı Türkçe sesli sohbet; tamamen yerelde çalışır (Gemma 4, Whisper, TTS), Notion sayfalarını sesle arayıp yazabilir." },
       { name: "Yüz Yüze", url: "https://yuzyuze-seven.vercel.app", stack: "FastAPI, React, ComfyUI, Wan 2.2", desc: "YouTube klibindeki kişiyi senin fotoğrafınla değiştirir; 12 GB GPU'lu bir bilgisayarda yerel çalışır." },
       { name: "Görünüş Tahmini", url: "https://gender-classifier-app.vercel.app", stack: "ONNX Runtime Web, YuNet, ViT", desc: "Tarayıcıda, sunucusuz çalışan görünüşe dayalı cinsiyet tahmini." },
       { name: "Muhasebeci", url: "https://muhasebeciapp.vercel.app", stack: "Next.js, Neon Postgres", desc: "Tekrarlayan kurallar, taksitler ve kira takibi olan kişisel gelir-gider uygulaması." },
